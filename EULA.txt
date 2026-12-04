@@ -35,8 +35,6 @@ and any other source expressly identified by the Developer in writing as an offi
 - Official website: https://gminer.pro
 - Official GitHub repository: https://github.com/develsoftware/GMinerRelease
 - Official releases: https://github.com/develsoftware/GMinerRelease/releases
-- Official BitcoinTalk topic: https://bitcointalk.org/index.php?topic=5034735.0
-- Official Discord: https://discord.gg/J7RUG3FDYw
 - Official Telegram chat: https://telegram.me/gminer_talk
 - Official Telegram announcements: https://telegram.me/gminer_releases
 
@@ -296,8 +294,6 @@ Copyright © 2018–2026 ООО «ДевелСофт». Все права защ
 - Официальный сайт: https://gminer.pro
 - Официальный репозиторий GitHub: https://github.com/develsoftware/GMinerRelease
 - Официальные релизы: https://github.com/develsoftware/GMinerRelease/releases
-- Официальная тема BitcoinTalk: https://bitcointalk.org/index.php?topic=5034735.0
-- Официальный Discord: https://discord.gg/J7RUG3FDYw
 - Официальный чат Telegram: https://telegram.me/gminer_talk
 - Официальный канал анонсов Telegram: https://telegram.me/gminer_releases
 
